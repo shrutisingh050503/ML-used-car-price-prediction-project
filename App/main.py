@@ -21,7 +21,7 @@ st.set_page_config(
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 
-MODEL_PATH = PROJECT_DIR / "final_random_forest_model.pkl"
+MODEL_PATH = PROJECT_DIR / "final_random_forest_model.joblib"
 MAPPING_PATH = PROJECT_DIR / "encoding_maps.joblib"
 
 @st.cache_resource
